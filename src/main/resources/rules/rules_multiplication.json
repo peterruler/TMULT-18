@@ -1,0 +1,163 @@
+{
+  "q0": {
+    "0__": {
+      "tape1": {
+        "write": "x",
+        "direction": "R"
+      },
+      "tape2": {
+        "write": "0",
+        "direction": "R"
+      },
+      "tape3": {
+        "write": "_",
+        "direction": "S"
+      },
+      "transition": "q1"
+    },
+    "1__": {
+      "tape1": {
+        "write": "1",
+        "direction": "S"
+      },
+      "tape2": {
+        "write": "_",
+        "direction": "S"
+      },
+      "tape3": {
+        "write": "_",
+        "direction": "S"
+      },
+      "transition": "q4"
+    }
+  },
+  "q1": {
+    "0__": {
+      "tape1": {
+        "write": "0",
+        "direction": "R"
+      },
+      "tape2": {
+        "write": "_",
+        "direction": "S"
+      },
+      "tape3": {
+        "write": "_",
+        "direction": "S"
+      },
+      "transition": "q1"
+    },
+    "1__": {
+      "tape1": {
+        "write": "1",
+        "direction": "R"
+      },
+      "tape2": {
+        "write": "_",
+        "direction": "S"
+      },
+      "tape3": {
+        "write": "_",
+        "direction": "S"
+      },
+      "transition": "q2"
+    }
+  },
+  "q2": {
+    "0__": {
+      "tape1": {
+        "write": "0",
+        "direction": "R"
+      },
+      "tape2": {
+        "write": "_",
+        "direction": "S"
+      },
+      "tape3": {
+        "write": "0",
+        "direction": "R"
+      },
+      "transition": "q2"
+    },
+    "___": {
+      "tape1": {
+        "write": "_",
+        "direction": "L"
+      },
+      "tape2": {
+        "write": "_",
+        "direction": "S"
+      },
+      "tape3": {
+        "write": "_",
+        "direction": "S"
+      },
+      "transition": "q3"
+    }
+  },
+  "q3": {
+    "0__": {
+      "tape1": {
+        "write": "0",
+        "direction": "L"
+      },
+      "tape2": {
+        "write": "_",
+        "direction": "S"
+      },
+      "tape3": {
+        "write": "_",
+        "direction": "S"
+      },
+      "transition": "q3"
+    },
+    "1__": {
+      "tape1": {
+        "write": "1",
+        "direction": "L"
+      },
+      "tape2": {
+        "write": "_",
+        "direction": "S"
+      },
+      "tape3": {
+        "write": "_",
+        "direction": "S"
+      },
+      "transition": "q5"
+    }
+  },
+  "q5": {
+    "0__": {
+      "tape1": {
+        "write": "0",
+        "direction": "L"
+      },
+      "tape2": {
+        "write": "_",
+        "direction": "S"
+      },
+      "tape3": {
+        "write": "_",
+        "direction": "S"
+      },
+      "transition": "q5"
+    },
+    "x__": {
+      "tape1": {
+        "write": "x",
+        "direction": "R"
+      },
+      "tape2": {
+        "write": "_",
+        "direction": "S"
+      },
+      "tape3": {
+        "write": "_",
+        "direction": "S"
+      },
+      "transition": "q0"
+    }
+  },
+  "q4": {}
+}
